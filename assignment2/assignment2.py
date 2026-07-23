@@ -49,7 +49,6 @@ print(employees)
 
 # Task 3: Find the Column Index
 
-employees = read_employees()
 print(employees)
 
 def column_index(column_name):
@@ -181,12 +180,12 @@ print(minutes_list)
 # Task 15:
 
 def write_sorted_list():
-    minutes_list.sort(key=lambda x: x[1])
+    sorted_minutes = sorted(minutes_list, key=lambda x: x[1])
 
     converted_list = list(
         map(
             lambda x: (x[0], datetime.strftime(x[1], "%B %d, %Y")),
-            minutes_list,
+            sorted_minutes,
         )
     )
 

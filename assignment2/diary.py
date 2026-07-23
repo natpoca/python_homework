@@ -3,13 +3,12 @@
 import traceback
 try:
     with open("diary.txt", "a") as file:
-        entry = input("What happened today?")
+        line = input("What happened today? ")
 
-        while entry != "done for now":
-            file.write(entry + "\n")
-            entry = input("What else?")
-
-        file.write(entry + "\n")
+        while line != "done for now":
+            file.write(line + "\n")
+            line = input("What else? ")
+        file.write(line + "\n")
 
 except Exception as e:
     trace_back = traceback.extract_tb(e.__traceback__)
